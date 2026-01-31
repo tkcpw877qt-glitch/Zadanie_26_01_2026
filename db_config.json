@@ -1,0 +1,14 @@
+{
+  "host": "localhost",
+  "port": 5432,
+  "database": "test_system",
+  "user": "mihail_db",
+  "password": "qwerty",
+  "options": {
+    "connect_timeout": 10,
+    "sslmode": "disable"
+  },
+  "auto_reconnect": true,
+  "max_connections": 100,
+  "min_connections": 1
+}
